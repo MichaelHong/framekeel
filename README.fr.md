@@ -2,22 +2,59 @@
 
 # FrameKeel Studio
 
-**Du scénario au montage, plan par plan.** FrameKeel Studio réunit les outils de production sur votre ordinateur, pour le cinéma indépendant, l’animation et la publicité. Si le client souhaite changer une prise, comparez les versions et remplacez uniquement le passage concerné.
+**Un canevas infini pour le cinéma, la publicité et l’animation 3D.** FrameKeel Studio réunit scénario, références, découpage et montage dans un projet local. Suivez une scène jusqu’au montage final ou retrouvez directement le seul plan à refaire.
 
 [Télécharger FrameKeel Studio (.zip)](https://github.com/MichaelHong/framekeel/releases/latest/download/FrameKeel-Studio.zip) · [Notes de version](https://github.com/MichaelHong/framekeel/releases/latest) · [SHA-256](https://github.com/MichaelHong/framekeel/releases/latest/download/SHA256SUMS.txt)
 
-Édition communautaire gratuite. Testée sur Mac avec puce Apple, sous macOS et Chrome. Interface et guides en sept langues. La langue par défaut est l’anglais. Modifiez-la sous le logo ou dans les réglages du canevas. Le navigateur mémorise votre choix. Aucun compte ni clé pour démarrer. La génération en ligne est facturée séparément.
+![Last Signal · À gauche, le scénario et le dessin de Pip. Au centre, le découpage. À droite, trois études de cadrage importées.](screenshots/canvas.png)
 
-![Comparaison de modèles vidéo, tarifs indicatifs et évaluations locales dans FrameKeel Studio](screenshots/compare.png)
+*Last Signal · À gauche, le scénario et le dessin de Pip. Au centre, le découpage. À droite, trois études de cadrage importées.*
 
-## Fonctions
+## Canevas infini | Du scénario à la séquence
 
-- Décomposez le scénario en actions et en plans modifiables. Distinguez l’image initiale, le mouvement de caméra et les raccords. Réutilisez les références des personnages, des décors et des accessoires.
-- Choisissez pour chaque plan un déplacement de caméra entre plusieurs calques, le montage de prises existantes ou la génération vidéo. Avec Blender, préparez aussi les cadrages et l’éclairage d’un produit.
-- Comparez les modèles d’image, de vidéo, de voix, de musique et de langage grâce aux tarifs indicatifs et à vos propres essais A/B.
-- Ajustez les plans, synchronisez les voix et les sous-titres, mixez la musique et exportez localement. Retrouvez les défauts par repère temporel et séparez la livraison client de l’archive de travail.
+Placez librement les blocs de texte, d’image et de vidéo. Reliez chaque plan à ses références. Prenez du recul pour lire la séquence ou suivez un lien jusqu’au dessin du personnage. Rangez les blocs par étape de production ou sur une grille.
+
+Créez un canevas par scène ou dupliquez-le pour essayer une autre ouverture. Réutilisez personnages, décors et accessoires de la bibliothèque. Déplacer une carte ne change pas le montage : c’est la timeline qui fixe l’ordre de lecture.
+
+### Cinéma et séries | Un tournant en trois plans
+
+Une voix perce les parasites : « Pip, rentre à la maison. » Le plan large révèle son isolement. La caméra s’approche de ses yeux qui s’éclairent. Une impulsion bleue sur le récepteur suffit à donner sa réponse.
+
+- Décomposez le scénario en temps forts modifiables ou passez au découpage. Précisez cadre, mouvement, lumière, dialogue, son et durée.
+- Séparez la composition de la première image du mouvement à venir. Combinez plans générés par IA, rushes existants et illustrations en parallaxe 2,5D.
+- Visionnez les prises et choisissez une version. Remplacez seulement le deuxième plan dans le montage et gardez la prise précédente pour comparaison.
+
+### Publicité | Du visuel principal au film produit
+
+Préparez une image fixe avec des références distinctes pour la composition, les finitions et la lumière. Passez à la publicité vidéo dans le même projet et reprenez les éléments archivés.
+
+![Sunbeam · Vue d’ensemble de l’appareil, reflet dans l’objectif, puis détail du déclencheur en rythme.](screenshots/ad.png)
+
+*Sunbeam · Vue d’ensemble de l’appareil, reflet dans l’objectif, puis détail du déclencheur en rythme.*
+
+« Gardons le boîtier orange, mais atténuons le reflet. » Comparez les variantes du plan 02 à la photo produit. Remplacez cet insert sans toucher à l’ouverture ni au déclic final. Pour respecter la géométrie exacte, importez le modèle 3D dans le studio virtuel.
+
+### Animation 3D | Du mouvement à la lumière
+
+Dans Blender, vérifiez les positions, les occultations et les trajectoires de caméra. Le modèle sans texture sert au cadrage ; les couleurs et les matières viennent des références artistiques.
+
+![Studio virtuel · Première image rendue dans Cycles avec une focale de 50 mm et deux clés de caméra aux images 1 et 96.](screenshots/studio.png)
+
+*Studio virtuel · Première image rendue dans Cycles avec une focale de 50 mm et deux clés de caméra aux images 1 et 96.*
+
+Importez un fichier .blend préparé. Animez une orbite, une rotation du produit ou un balayage lumineux. Vérifiez le cadre dans Workbench, l’éclairage dans Eevee et les reflets dans Cycles. Testez six images avec les réglages finaux pour estimer le temps de rendu, puis rattachez le clip au plan. La modélisation et le rig se font dans Blender, à installer séparément.
+
+### Montage et livraison | Du timecode au plan source
+
+Ajustez les coupes, synchronisez voix et sous-titres, mixez la musique et exportez en MP4 en local avec FFmpeg. Depuis le contrôle qualité, retrouvez l’instant et le plan à corriger. Séparez le livrable client de l’archive du projet modifiable.
+
+Comparez les capacités, les prix indicatifs et vos propres essais pour les modèles d’image, de vidéo, de voix, de musique et de texte. Les illustrations sont des rendus Blender originaux. Les projets de démonstration ne sont pas inclus et ne constituent pas un test de modèle.
+
+[Comparaison de modèles vidéo, tarifs indicatifs et évaluations locales dans FrameKeel Studio](screenshots/compare.png)
 
 ## Télécharger et lancer sur macOS
+
+Édition communautaire gratuite. Testée sur Mac avec puce Apple, sous macOS et Chrome. Interface et guides en sept langues. La langue par défaut est l’anglais. Modifiez-la sous le logo ou dans les réglages du canevas. Le navigateur mémorise votre choix. Aucun compte ni clé pour démarrer. La génération en ligne est facturée séparément.
 
 [Node.js 24 LTS](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html)
 
@@ -39,8 +76,8 @@ ffprobe -version
 
 ## Essayer sans dépenser de crédits
 
+- Créez un projet de film, reliez un scénario à une image et rangez le canevas par étape. Ajustez le zoom, enregistrez et rouvrez le projet.
 - Ouvrez `Réglages des modèles` → `Comparer les modèles` → `Images`. Choisissez deux modèles et deux fichiers locaux différents. Notez les résultats sans lancer de génération.
-- Sélectionnez `Nouveau projet de film` pour un film ou `Publicité vidéo` pour un spot. Retrouvez les projets enregistrés dans `Tous les projets`.
 - Après validation d’une vidéo, ouvrez `Production` → `Montage`, ajoutez-la avec + et ajustez sa durée. Vérifiez et confirmez le rendu local via `Rendu et export` → `Rendu vidéo local`.
 
 ## Fichiers et services
@@ -60,4 +97,4 @@ Enregistrez, attendez la fin des tâches puis appuyez sur `Ctrl+C` dans Terminal
 - Si `node --version` échoue, installez Node.js 24 et relancez Terminal. Si `start.mjs` est introuvable, vérifiez le dossier décompressé.
 - Si la page ne s’ouvre pas, consultez Terminal. Arrêtez l’ancienne instance et vérifiez que les ports 5489 et 5490 sont libres. Utilisez l’adresse locale plutôt que le fichier index.html.
 
-FrameKeel Studio · Community v62 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
+FrameKeel Studio · Community v63 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`

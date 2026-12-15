@@ -2,22 +2,59 @@
 
 # FrameKeel Studio
 
-**Do roteiro à tela, plano a plano.** O FrameKeel Studio reúne ferramentas de produção no seu computador para cineastas independentes, equipes de animação e estúdios de publicidade. Se o cliente pedir outra tomada, compare as versões e troque só aquele trecho, preservando o restante da edição.
+**Uma tela infinita para cinema, publicidade e animação 3D.** O FrameKeel Studio reúne roteiro, referências, planos e montagem em um projeto local. Acompanhe uma cena até o corte final ou volte direto ao único plano que precisa de outra tomada.
 
 [Baixar FrameKeel Studio (.zip)](https://github.com/MichaelHong/framekeel/releases/latest/download/FrameKeel-Studio.zip) · [Notas da versão](https://github.com/MichaelHong/framekeel/releases/latest) · [SHA-256](https://github.com/MichaelHong/framekeel/releases/latest/download/SHA256SUMS.txt)
 
-Edição comunitária gratuita. Testada em Mac com chip Apple, macOS e Chrome. Interface e guias em sete idiomas. O idioma inicial é o inglês. Altere-o abaixo do logotipo ou nas configurações da tela. O navegador salva sua escolha. Não é preciso ter conta nem chave para começar. A geração na nuvem é cobrada separadamente.
+![Last Signal · À esquerda, roteiro e referência de Pip. No centro, a decupagem. À direita, três estudos de enquadramento importados.](screenshots/canvas.png)
 
-![Comparação de modelos de vídeo, preços de referência e avaliações locais no FrameKeel Studio](screenshots/compare.png)
+*Last Signal · À esquerda, roteiro e referência de Pip. No centro, a decupagem. À direita, três estudos de enquadramento importados.*
 
-## O que você pode fazer
+## Tela infinita | Do roteiro à sequência
 
-- Transforme o roteiro em ações e planos editáveis. Separe as instruções do quadro inicial, os movimentos de câmera e as notas de continuidade. Reaproveite referências de personagens, cenários e objetos.
-- Escolha como produzir cada plano: mova a câmera entre camadas de ilustração, edite material existente ou solicite a geração de vídeo. Com o Blender, ensaie enquadramentos e teste a iluminação de produtos.
-- Compare modelos de imagem, vídeo, voz, música e linguagem usando preços de referência e testes A/B com suas próprias amostras.
-- Apare clipes, sincronize falas e legendas, misture a música e exporte localmente. Localize problemas pelo tempo exato e separe a entrega ao cliente do arquivo do projeto.
+Arraste nós de texto, imagem e vídeo e ligue cada plano às suas referências. Afaste a câmera para ver a sequência ou siga uma conexão até o desenho do personagem. Organize os nós por etapa de produção ou em grade.
+
+Use uma tela por cena ou duplique uma delas para experimentar outra abertura. Reaproveite personagens, cenários e objetos da biblioteca. Mover cartões não altera a montagem: a linha do tempo define a ordem de reprodução.
+
+### Cinema e séries | Uma virada em três planos
+
+Uma voz atravessa a estática: “Pip, volte para casa”. O plano geral mostra como ele está longe. A câmera se aproxima dos olhos que se iluminam. Um pulso azul no receptor dá a resposta sem mais uma fala.
+
+- Divida o roteiro em momentos editáveis ou vá direto à decupagem. Defina enquadramento, movimento, luz, diálogo, som e duração.
+- Separe a composição do primeiro quadro do movimento seguinte. Combine vídeos gerados por IA, material já filmado e paralaxe 2,5D com ilustrações em camadas.
+- Reproduza as tomadas e escolha uma versão. Substitua apenas o segundo plano na linha do tempo e guarde o anterior para comparar.
+
+### Publicidade | Da imagem principal ao comercial
+
+Comece pela imagem do produto. Use referências distintas para composição, acabamento e iluminação. Passe ao anúncio em vídeo no mesmo projeto e reutilize os arquivos já salvos.
+
+![Sunbeam · Primeiro a câmera inteira, depois o reflexo na lente e por fim o botão do obturador no ritmo da música.](screenshots/ad.png)
+
+*Sunbeam · Primeiro a câmera inteira, depois o reflexo na lente e por fim o botão do obturador no ritmo da música.*
+
+“Mantenha o laranja e suavize o reflexo.” Compare as versões do plano 02 com a foto do produto. Troque só esse detalhe, preservando a abertura e o clique final. Quando a geometria precisar ser exata, use o modelo 3D no estúdio virtual.
+
+### Animação 3D | Planeje o movimento e ilumine a cena
+
+Na prévia do Blender, verifique posições, oclusões e trajetórias de câmera. O modelo sem texturas orienta o enquadramento; a arte final define cores e materiais.
+
+![Estúdio virtual · Primeiro quadro renderizado no Cycles com lente de 50 mm e quadros-chave de câmera em 1 e 96.](screenshots/studio.png)
+
+*Estúdio virtual · Primeiro quadro renderizado no Cycles com lente de 50 mm e quadros-chave de câmera em 1 e 96.*
+
+Importe um arquivo .blend preparado. Anime a órbita da câmera, a rotação do produto ou a passagem da luz. Confira o enquadramento no Workbench, a luz no Eevee e os reflexos no Cycles. Teste seis quadros com os ajustes finais para estimar o tempo de renderização e vincule o clipe ao plano. A modelagem e o rig são feitos no Blender, instalado à parte.
+
+### Montagem e entrega | Do código de tempo ao plano original
+
+Corte clipes, sincronize falas e legendas, misture música e exporte um MP4 local com FFmpeg. A verificação de qualidade leva ao instante e ao plano que precisam de ajuste. Separe a entrega ao cliente do arquivo editável do projeto.
+
+Compare recursos, preços de referência e amostras próprias de modelos de imagem, vídeo, voz, música e linguagem. As imagens são renderizações originais feitas no Blender. Os projetos de exemplo não acompanham o pacote nem avaliam um modelo de geração.
+
+[Comparação de modelos de vídeo, preços de referência e avaliações locais no FrameKeel Studio](screenshots/compare.png)
 
 ## Instalação no macOS
+
+Edição comunitária gratuita. Testada em Mac com chip Apple, macOS e Chrome. Interface e guias em sete idiomas. O idioma inicial é o inglês. Altere-o abaixo do logotipo ou nas configurações da tela. O navegador salva sua escolha. Não é preciso ter conta nem chave para começar. A geração na nuvem é cobrada separadamente.
 
 [Node.js 24 LTS](https://nodejs.org/en/download) · [FFmpeg](https://ffmpeg.org/download.html)
 
@@ -39,8 +76,8 @@ ffprobe -version
 
 ## Experimente sem gastar créditos
 
+- Crie um projeto de filme, conecte o roteiro a uma imagem e organize os nós por etapa. Ajuste o zoom, salve e reabra o projeto.
 - Abra `Configurações de modelos` → `Comparar modelos` → `Imagens`. Selecione dois modelos e carregue uma amostra local diferente para cada um. A avaliação não inicia nenhuma geração.
-- Escolha `Novo projeto de filme` para um filme ou `Anúncio em vídeo` para um anúncio. Os projetos salvos ficam em `Todos os projetos`.
 - Com um vídeo aprovado, entre em `Produção` → `Linha do tempo`. Adicione o clipe com + e ajuste a duração. Em `Renderizar e exportar` → `Renderizar vídeo localmente`, revise e confirme a exportação local.
 
 ## Arquivos e serviços
@@ -60,4 +97,4 @@ Salve o projeto, aguarde a conclusão das tarefas e pressione `Ctrl+C` no Termin
 - Se `node --version` falhar, instale o Node.js 24 e reabra o Terminal. Se `start.mjs` não for encontrado, confira a pasta descompactada.
 - Se a página não abrir, verifique o Terminal, encerre a instância anterior e veja se as portas 5489 e 5490 estão livres. Use o endereço local em vez de abrir index.html.
 
-FrameKeel Studio · Community v62 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
+FrameKeel Studio · Community v63 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
