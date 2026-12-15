@@ -6,7 +6,7 @@
 
 [Baixar FrameKeel Studio (.zip)](https://github.com/MichaelHong/framekeel/releases/latest/download/FrameKeel-Studio.zip) · [Notas da versão](https://github.com/MichaelHong/framekeel/releases/latest) · [SHA-256](https://github.com/MichaelHong/framekeel/releases/latest/download/SHA256SUMS.txt)
 
-Edição comunitária gratuita. Testada em Mac com chip Apple, macOS e Chrome. Interface em chinês simplificado e guias em sete idiomas. Não é preciso ter conta nem chave para começar. A geração na nuvem é cobrada separadamente.
+Edição comunitária gratuita. Testada em Mac com chip Apple, macOS e Chrome. Interface e guias em sete idiomas. O idioma inicial é o inglês. Altere-o abaixo do logotipo ou nas configurações da tela. O navegador salva sua escolha. Não é preciso ter conta nem chave para começar. A geração na nuvem é cobrada separadamente.
 
 ![Comparação de modelos de vídeo, preços de referência e avaliações locais no FrameKeel Studio](screenshots/compare.png)
 
@@ -28,7 +28,7 @@ node --version
 node start.mjs
 ```
 
-[http://127.0.0.1:5489/](http://127.0.0.1:5489/) · Abra esse endereço no Chrome e deixe o Terminal em execução. O link `Quick start` na página inicial abre os guias locais. Na próxima vez, execute `node start.mjs` na mesma pasta.
+[http://127.0.0.1:5489/](http://127.0.0.1:5489/) · Abra esse endereço no Chrome e deixe o Terminal em execução. O link `Início rápido` na página inicial abre os guias locais. Na próxima vez, execute `node start.mjs` na mesma pasta.
 
 Para verificar e exportar mídias localmente, instale o FFmpeg e o ffprobe e adicione ambos ao PATH. Teste os comandos no mesmo Terminal antes de iniciar o aplicativo. O Blender e o Edge TTS são opcionais e instalados separadamente.
 
@@ -39,9 +39,9 @@ ffprobe -version
 
 ## Experimente sem gastar créditos
 
-- Abra `模型设置` (modelos) → `模型对比` (comparar) → `图像` (imagens). Selecione dois modelos e carregue uma amostra local diferente para cada um. A avaliação não inicia nenhuma geração.
-- Escolha `新建影视项目` para um filme ou `广告视频` para um anúncio. Os projetos salvos ficam em `全部项目`.
-- Com um vídeo aprovado, entre em `制作进度` (produção) → `时间线` (linha do tempo). Adicione o clipe com + e ajuste a duração. Em `合成与导出` → `本机合成视频`, revise e confirme a exportação local.
+- Abra `Configurações de modelos` → `Comparar modelos` → `Imagens`. Selecione dois modelos e carregue uma amostra local diferente para cada um. A avaliação não inicia nenhuma geração.
+- Escolha `Novo projeto de filme` para um filme ou `Anúncio em vídeo` para um anúncio. Os projetos salvos ficam em `Todos os projetos`.
+- Com um vídeo aprovado, entre em `Produção` → `Linha do tempo`. Adicione o clipe com + e ajuste a duração. Em `Renderizar e exportar` → `Renderizar vídeo localmente`, revise e confirme a exportação local.
 
 ## Arquivos e serviços
 
@@ -60,4 +60,4 @@ Salve o projeto, aguarde a conclusão das tarefas e pressione `Ctrl+C` no Termin
 - Se `node --version` falhar, instale o Node.js 24 e reabra o Terminal. Se `start.mjs` não for encontrado, confira a pasta descompactada.
 - Se a página não abrir, verifique o Terminal, encerre a instância anterior e veja se as portas 5489 e 5490 estão livres. Use o endereço local em vez de abrir index.html.
 
-FrameKeel Studio · Community v59 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
+FrameKeel Studio · Community v62 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`

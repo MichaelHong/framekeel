@@ -6,7 +6,7 @@
 
 [Download FrameKeel Studio (.zip)](https://github.com/MichaelHong/framekeel/releases/latest/download/FrameKeel-Studio.zip) · [Release notes](https://github.com/MichaelHong/framekeel/releases/latest) · [SHA-256](https://github.com/MichaelHong/framekeel/releases/latest/download/SHA256SUMS.txt)
 
-Free community download · Tested on Apple silicon with macOS and Chrome · Simplified Chinese interface · Guides in seven languages. No account or API key is required to start. Cloud generation is billed separately.
+Free community download · Tested on Apple silicon with macOS and Chrome · UI and guides in seven languages. English is the default. Switch languages under the logo or in Canvas settings. Your browser remembers the choice. No account or API key is required to start. Cloud generation is billed separately.
 
 ![FrameKeel Studio comparing video model capabilities, reference prices and local ratings](screenshots/compare.png)
 
@@ -39,9 +39,9 @@ ffprobe -version
 
 ## Try it without spending credits
 
-- Open `模型设置` (model settings) → `模型对比` (compare). Select `图像` (images), choose two models and load two different local samples. Rate them without sending a generation request.
-- Choose `新建影视项目` (new film project) for a film or `广告视频` for a product spot. Reopen saved projects from `全部项目`.
-- Once a video is approved, open `制作进度` (production) → `时间线` (timeline), add it with + and trim. Choose `合成与导出` → `本机合成视频` to review and confirm the local render.
+- Open `Model settings` → `Compare models`. Select `Images`, choose two models and load two different local samples. Rate them without sending a generation request.
+- Choose `New film project` for a film or `Video ad` for a product spot. Reopen saved projects from `All projects`.
+- Once a video is approved, open `Production` → `Timeline`, add it with + and trim. Choose `Render and export` → `Render video locally` to review and confirm the local render.
 
 ## Your files and providers
 
@@ -60,4 +60,4 @@ Save, wait for jobs to finish and press `Ctrl+C` in Terminal. Before upgrading, 
 - If `node --version` fails, install Node.js 24 and reopen Terminal. If `start.mjs` cannot be found, check the extracted folder.
 - If the page will not open, read the Terminal message. Stop any previous instance and check that ports 5489 and 5490 are free. Use the local address above instead of opening index.html.
 
-FrameKeel Studio · Community v59 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
+FrameKeel Studio · Community v62 · [GitHub](https://github.com/MichaelHong/framekeel) · `THIRD_PARTY.txt`
